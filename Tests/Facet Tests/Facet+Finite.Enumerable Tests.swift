@@ -1,5 +1,4 @@
 import Facet
-import Facet_Test_Support
 import Finite
 import Testing
 

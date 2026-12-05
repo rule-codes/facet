@@ -11,10 +11,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Facet", targets: ["Facet"]),
-
-        .library(name: "Facet Foundation Integration", targets: ["Facet Foundation Integration"]),
-        .library(name: "Facet Test Support", targets: ["Facet Test Support"]),
+        .library(name: "Facet", targets: ["Facet"])
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/tagged", branch: "main"),
@@ -42,21 +39,6 @@ let package = Package(
         ),
     ],
     targets: [
-        .testTarget(
-            name: "Facet Finite Integration Tests",
-            dependencies: [
-                .target(name: "Facet"),
-                .target(name: "Facet Test Support"),
-                .product(name: "Axis", package: "axis"),
-                .product(name: "Cardinal", package: "cardinal"),
-                .product(name: "Direction", package: "direction"),
-                .product(name: "Finite", package: "finite"),
-                .product(name: "Ordinal", package: "ordinal"),
-                .product(name: "Index", package: "index"),
-                .product(name: "Tagged", package: "tagged"),
-            ],
-            path: "Tests/Facet Finite Integration Tests"
-        ),
         .target(
             name: "Facet",
             dependencies: [
@@ -71,26 +53,10 @@ let package = Package(
             path: "Sources/Facet"
         ),
 
-        .target(
-            name: "Facet Foundation Integration",
-            dependencies: [
-                .target(name: "Facet")
-            ],
-            path: "Sources/Facet Foundation Integration"
-        ),
-        .target(
-            name: "Facet Test Support",
-            dependencies: [
-                .target(name: "Facet"),
-                .product(name: "Ordinal", package: "ordinal"),
-            ],
-            path: "Tests/Support"
-        ),
         .testTarget(
             name: "Facet Tests",
             dependencies: [
                 .target(name: "Facet"),
-                .target(name: "Facet Test Support"),
                 .product(name: "Finite", package: "finite"),
             ],
             path: "Tests/Facet Tests"
