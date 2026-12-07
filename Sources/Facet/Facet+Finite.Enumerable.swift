@@ -19,6 +19,6 @@ extension Facet: Finite::Finite.Enumerable {
     public init(_unchecked: Void, ordinal: Ordinal) {
         let value = Int(clamping: ordinal.rawValue)
         let direction: Direction = (value % 2 == 0) ? .positive : .negative
-        self.init(axis: Axis.init(_unchecked: (), ordinal: Ordinal(UInt(bitPattern: value / 2))), direction: direction)
+        self.init(axis: Axis(_unchecked: (), ordinal: Ordinal(UInt(bitPattern: value / 2))), direction: direction)
     }
 }
