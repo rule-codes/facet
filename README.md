@@ -1,6 +1,6 @@
 # facet
 
-Use this package when you need to name one face of an `N`-dimensional box: a single axis together with the side of it you are on, such as the left or right edge of a rectangle or the top face of a cube. Start from `Facet<N>`. When every axis carries a sign at once, as for a corner region or quadrant, use swift-orthant instead.
+Use this package when you need to name one face of an `N`-dimensional box: a single axis together with the side of it you are on, such as the left or right edge of a rectangle or the top face of a cube. Start from `Facet<N>`. When every axis carries a sign at once, as for a corner region or quadrant, use orthant instead.
 
 ## Laws
 
