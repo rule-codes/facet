@@ -1,9 +1,30 @@
 # facet
 
-Use this package when you need to name one face of an `N`-dimensional box: a single axis together with the side of it you are on, such as the left or right edge of a rectangle or the top face of a cube. Start from `Facet<N>`. When every axis carries a sign at once, as for a corner region or quadrant, use orthant instead.
+Use this package when you need to name one face of an N-dimensional box: a single axis together with the side of it you are on, such as the left or right edge of a rectangle or the top face of a cube.
 
-## Laws
+Class: atom.
 
-- `opposite` keeps the axis, flips the direction, and applying it twice returns the original facet.
-- Facets are ordered axis-major, and on each axis `.positive` comes before `.negative`. Equality, hashing and comparison all use this ranking.
-- There are `2 * N` facets. A facet's `ordinal` is its position in that ordering, so `allCases` lists facets in sorted order, and building a facet back from its `ordinal` gives the same facet.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/facet", branch: "main")`
+- `.product(name: "Facet", package: "facet")`
+
+## Products
+
+- `Facet` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Facet
+
+- `Facet` (struct)
