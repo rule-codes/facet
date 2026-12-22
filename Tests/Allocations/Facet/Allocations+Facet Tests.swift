@@ -13,23 +13,8 @@
         }
 
         @Test
-        func `Facet less or equal by hand`() {
-            Self.record("Facet.<=(_:_:)", expected: 0) { Benchmark.consume(Self.lower <= Self.upper) }
-        }
-
-        @Test
         func `Facet equal by hand`() {
             Self.record("Facet.==(_:_:)", expected: 0) { Benchmark.consume(Self.lower == Self.upper) }
-        }
-
-        @Test
-        func `Facet greater by hand`() {
-            Self.record("Facet.>(_:_:)", expected: 0) { Benchmark.consume(Self.lower > Self.upper) }
-        }
-
-        @Test
-        func `Facet greater or equal by hand`() {
-            Self.record("Facet.>=(_:_:)", expected: 0) { Benchmark.consume(Self.lower >= Self.upper) }
         }
 
         @Test

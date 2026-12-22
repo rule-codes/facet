@@ -33,15 +33,6 @@ extension Facet {
     public static func < (lhs: Facet, rhs: Facet) -> Bool { lhs._rank < rhs._rank }
 
     @inlinable
-    public static func <= (lhs: Facet, rhs: Facet) -> Bool { lhs._rank <= rhs._rank }
-
-    @inlinable
-    public static func > (lhs: Facet, rhs: Facet) -> Bool { lhs._rank > rhs._rank }
-
-    @inlinable
-    public static func >= (lhs: Facet, rhs: Facet) -> Bool { lhs._rank >= rhs._rank }
-
-    @inlinable
     public func hash(into hasher: inout Hasher) { hasher.combine(_rank) }
 }
 
